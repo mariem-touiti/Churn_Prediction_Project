@@ -1,0 +1,14 @@
+feature,importance
+Contract,0.32301354
+HighRisk,0.21376209
+TechSupport,0.09622627
+InternetService,0.09361416
+OnlineSecurity,0.08011769
+tenure,0.03173741
+MonthlyCharges,0.025473105
+TotalCharges,0.023920057
+AvgMonthlyCharge,0.023733554
+PaymentMethod,0.022397872
+PaperlessBilling,0.022221355
+SeniorCitizen,0.021993577
+ServiceCount,0.021789324
